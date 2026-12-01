@@ -14,4 +14,8 @@ function changeFontSize(delta){
     tester.style.fontSize = `${currentSize}px`;
 
     console.log(currentSize);
+}   // ← closes changeFontSize here
+
+function randomBackground() {
+    document.body.style.backgroundColor = Math.random() < 0.5 ? "#00ff99" : "#8800ff";
 }
